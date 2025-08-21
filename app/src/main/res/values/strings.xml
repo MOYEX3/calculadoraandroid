@@ -1,0 +1,7 @@
+<resources>
+    <!-- Credenciales -->
+    <string name="app_name">calculadora0.1</string>
+    <string name="Developer">Moyex</string>
+    <string name="Desarrollo">Desarrollado por:</string>
+    <string name="Vercion">Vercion 0.0.1</string>
+</resources>
